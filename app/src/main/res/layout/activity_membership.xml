@@ -1,0 +1,413 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#15356B">
+
+    <!-- Top App Bar nền xanh navy tràn lên tận status bar -->
+    <LinearLayout
+        android:tag="status_bar_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#15356B">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:paddingHorizontal="14dp">
+
+            <ImageView
+                android:id="@+id/btn_membership_back"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_gravity="start|center_vertical"
+                android:padding="4dp"
+                android:src="@drawable/ic_arrow_right"
+                android:rotation="180"
+                app:tint="@color/white"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="Khách hàng thân thiết"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/btn_demo_switch_tier"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="end|center_vertical"
+                android:background="@drawable/bg_rounded_card"
+                android:backgroundTint="#29FFFFFF"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="5dp"
+                android:text="Thử hạng"
+                android:textColor="@color/white"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:clickable="true"
+                android:focusable="true" />
+        </FrameLayout>
+    </LinearLayout>
+
+    <!-- Nội dung chính trên nền xanh navy sâu #15356B giống mẫu -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:background="#15356B">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Trang trí ngôi sao góc trên phải -->
+            <ImageView
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                android:layout_gravity="top|end"
+                android:layout_marginTop="6dp"
+                android:layout_marginEnd="6dp"
+                android:rotation="14"
+                android:src="@drawable/ic_star_sparkle" />
+
+            <ImageView
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_gravity="top|end"
+                android:layout_marginTop="28dp"
+                android:layout_marginEnd="46dp"
+                android:rotation="-12"
+                android:src="@drawable/ic_star_sparkle" />
+
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:layout_gravity="top|end"
+                android:layout_marginTop="52dp"
+                android:layout_marginEnd="10dp"
+                android:rotation="20"
+                android:src="@drawable/ic_star_sparkle" />
+
+            <!-- Trang trí ngôi sao góc trái cạnh thẻ -->
+            <ImageView
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_gravity="top|start"
+                android:layout_marginTop="178dp"
+                android:layout_marginStart="24dp"
+                android:rotation="-16"
+                android:src="@drawable/ic_star_sparkle" />
+
+            <ImageView
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_gravity="top|start"
+                android:layout_marginTop="214dp"
+                android:layout_marginStart="12dp"
+                android:rotation="18"
+                android:src="@drawable/ic_star_sparkle" />
+
+            <!-- Nội dung xếp dọc căn giữa -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center_horizontal"
+                android:paddingTop="12dp"
+                android:paddingBottom="28dp"
+                android:paddingHorizontal="18dp">
+
+                <!-- Lời chào khách hàng & Hạng thành viên -->
+                <TextView
+                    android:id="@+id/tv_greeting_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="Thân chào Nguyễn Thiên Trung,"
+                    android:textColor="@color/white"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/tv_greeting_tier"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:gravity="center"
+                    android:text="Bạn đang là thành viên hạng Vàng!"
+                    android:textColor="@color/white"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <!-- THẺ HẠNG THÀNH VIÊN KIM LOẠI (Metallic Card giống mẫu) -->
+                <FrameLayout
+                    android:id="@+id/card_membership_visual"
+                    android:layout_width="284dp"
+                    android:layout_height="162dp"
+                    android:layout_marginTop="18dp"
+                    android:background="@drawable/bg_loyalty_card_gold"
+                    android:elevation="6dp">
+
+                    <!-- Watermark biểu tượng lớn mờ bên phải -->
+                    <ImageView
+                        android:layout_width="136dp"
+                        android:layout_height="136dp"
+                        android:layout_gravity="end|center_vertical"
+                        android:layout_marginEnd="-16dp"
+                        android:alpha="0.16"
+                        android:src="@drawable/ic_shield"
+                        app:tint="@color/white" />
+
+                    <TextView
+                        android:id="@+id/tv_card_watermark_letter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="end|center_vertical"
+                        android:layout_marginEnd="26dp"
+                        android:alpha="0.28"
+                        android:text="V"
+                        android:textColor="@color/white"
+                        android:textSize="62sp"
+                        android:textStyle="bold" />
+
+                    <!-- Thông tin trên mặt thẻ -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        android:gravity="center_vertical"
+                        android:paddingHorizontal="18dp"
+                        android:paddingVertical="16dp">
+
+                        <TextView
+                            android:id="@+id/tv_card_tier_tag"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="HẠNG VÀNG"
+                            android:textColor="#FFFFFF"
+                            android:alpha="0.88"
+                            android:textSize="11sp"
+                            android:textStyle="bold"
+                            android:letterSpacing="0.08" />
+
+                        <TextView
+                            android:id="@+id/tv_card_username"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="14dp"
+                            android:text="Nguyễn Thiên Trung"
+                            android:textColor="@color/white"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:text="Thời gian hiệu lực"
+                            android:textColor="#E2E8F0"
+                            android:textSize="12sp" />
+
+                        <TextView
+                            android:id="@+id/tv_card_valid_until"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:text="31/12/2026"
+                            android:textColor="@color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                </FrameLayout>
+
+                <!-- THẺ TRẮNG LỚN CHÍNH (Giống hệt khối trắng trong ảnh mẫu) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:background="@drawable/bg_rounded_card"
+                    android:elevation="6dp"
+                    android:orientation="vertical">
+
+                    <!-- Phần trên: Tiêu đề chu kỳ + Mô tả + 2 thống kê tròn (Tiết kiệm & Đã sử dụng) -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center_horizontal"
+                        android:paddingHorizontal="20dp"
+                        android:paddingTop="22dp"
+                        android:paddingBottom="22dp">
+
+                        <TextView
+                            android:id="@+id/tv_cycle_headline"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:text="Khởi động chu kỳ mới!"
+                            android:textColor="@color/text_primary"
+                            android:textSize="18sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tv_cycle_desc"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:gravity="center"
+                            android:lineSpacingExtra="3dp"
+                            android:text="Bạn đã hoàn thành 14 chuyến trong 6 tháng gần nhất. Hãy tiếp tục tích lũy để nhận thêm nhiều quyền lợi và ưu đãi hơn!"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="13.5sp" />
+
+                        <!-- 2 CỘT THỐNG KÊ TRÒN (ĐÃ BỎ "ĐÃ NHẬN XU" THEO YÊU CẦU) -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="22dp"
+                            android:orientation="horizontal"
+                            android:weightSum="2"
+                            android:baselineAligned="false">
+
+                            <!-- Cột 1: Tiết kiệm (tính từ tổng tiền giảm các voucher đã sử dụng) -->
+                            <LinearLayout
+                                android:id="@+id/layout_stat_savings"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center"
+                                android:orientation="vertical"
+                                android:paddingVertical="4dp"
+                                android:clickable="true"
+                                android:focusable="true">
+
+                                <FrameLayout
+                                    android:layout_width="58dp"
+                                    android:layout_height="58dp"
+                                    android:background="@drawable/bg_circle_icon"
+                                    android:backgroundTint="#EE4D2D">
+
+                                    <ImageView
+                                        android:layout_width="28dp"
+                                        android:layout_height="28dp"
+                                        android:layout_gravity="center"
+                                        android:src="@drawable/ic_price_tag" />
+                                </FrameLayout>
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="10dp"
+                                    android:text="Tiết kiệm"
+                                    android:textColor="@color/text_secondary"
+                                    android:textSize="13.5sp" />
+
+                                <TextView
+                                    android:id="@+id/tv_total_saved"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="3dp"
+                                    android:text="145.000đ"
+                                    android:textColor="@color/text_primary"
+                                    android:textSize="15.5sp"
+                                    android:textStyle="bold" />
+                            </LinearLayout>
+
+                            <!-- Cột 2: Đã sử dụng (tổng số voucher đã dùng) -->
+                            <LinearLayout
+                                android:id="@+id/layout_stat_used"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center"
+                                android:orientation="vertical"
+                                android:paddingVertical="4dp"
+                                android:clickable="true"
+                                android:focusable="true">
+
+                                <FrameLayout
+                                    android:layout_width="58dp"
+                                    android:layout_height="58dp"
+                                    android:background="@drawable/bg_circle_icon"
+                                    android:backgroundTint="#EE4D2D">
+
+                                    <ImageView
+                                        android:layout_width="28dp"
+                                        android:layout_height="28dp"
+                                        android:layout_gravity="center"
+                                        android:src="@drawable/ic_voucher_percent" />
+                                </FrameLayout>
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="10dp"
+                                    android:text="Đã sử dụng"
+                                    android:textColor="@color/text_secondary"
+                                    android:textSize="13.5sp" />
+
+                                <TextView
+                                    android:id="@+id/tv_total_used_vouchers"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="3dp"
+                                    android:text="8 voucher"
+                                    android:textColor="@color/text_primary"
+                                    android:textSize="15.5sp"
+                                    android:textStyle="bold" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Đường kẻ mảnh phân cách -->
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="#E5E7EB" />
+
+                    <!-- Phần dưới: Xem thêm ưu đãi (Chạm để xem các voucher còn lại của hạng hiện tại) -->
+                    <LinearLayout
+                        android:id="@+id/btn_see_more_offers"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center_horizontal"
+                        android:paddingHorizontal="20dp"
+                        android:paddingTop="18dp"
+                        android:paddingBottom="24dp"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true"
+                        android:focusable="true">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Xem thêm ưu đãi"
+                            android:textColor="@color/text_primary"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <ImageView
+                            android:layout_width="96dp"
+                            android:layout_height="96dp"
+                            android:layout_marginTop="14dp"
+                            android:src="@drawable/ic_clipboard_offers" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </FrameLayout>
+    </ScrollView>
+
+</LinearLayout>

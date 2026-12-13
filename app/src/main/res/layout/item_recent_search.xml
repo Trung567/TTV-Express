@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="216dp"
+    android:layout_height="wrap_content"
+    android:minHeight="124dp"
+    android:layout_marginEnd="14dp"
+    android:background="@drawable/bg_rounded_card"
+    android:elevation="4dp"
+    android:padding="16dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:src="@drawable/ic_time"
+            app:tint="@color/primary_red" />
+
+        <TextView
+            android:id="@+id/tv_recent_bus_class"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:background="@drawable/bg_rounded_card"
+            android:backgroundTint="@color/primary_red_light"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="3dp"
+            android:text="Thường"
+            android:textColor="@color/primary_red"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_recent_route"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="Nam Định → Hà Nội"
+        android:textColor="@color/text_primary"
+        android:textSize="15.5sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tv_recent_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="T4, 02/12/2026 • Một chiều"
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Tìm lại ngay  ›"
+        android:textColor="@color/primary_red"
+        android:textSize="13.5sp"
+        android:textStyle="bold" />
+</LinearLayout>

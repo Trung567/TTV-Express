@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <group
+        android:pivotX="48"
+        android:pivotY="48"
+        android:rotation="-10">
+        <!-- Board outer red -->
+        <path
+            android:fillColor="#E53935"
+            android:pathData="M24,18 L72,18 Q76,18 76,22 L76,82 Q76,86 72,86 L24,86 Q20,86 20,82 L20,22 Q20,18 24,18 Z" />
+        <!-- Inner white paper -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M26,24 L70,24 L70,80 L26,80 Z" />
+        <!-- Gold top clip -->
+        <path
+            android:fillColor="#FBBF24"
+            android:pathData="M36,14 L60,14 Q63,14 63,17 L63,25 Q63,27 60,27 L36,27 Q33,27 33,25 L33,17 Q33,14 36,14 Z" />
+        <path
+            android:fillColor="#F59E0B"
+            android:pathData="M43,10 L53,10 Q55,10 55,12 L55,16 L41,16 L41,12 Q41,10 43,10 Z" />
+        <!-- Checklist circles and lines -->
+        <path
+            android:fillColor="#CBD5E1"
+            android:pathData="M33,37 m-3,0 a3,3 0,1 1,6 0 a3,3 0,1 1,-6 0 M41,35 L64,35 L64,39 L41,39 Z" />
+        <path
+            android:fillColor="#CBD5E1"
+            android:pathData="M33,49 m-3,0 a3,3 0,1 1,6 0 a3,3 0,1 1,-6 0 M41,47 L64,47 L64,51 L41,51 Z" />
+        <path
+            android:fillColor="#CBD5E1"
+            android:pathData="M33,61 m-3,0 a3,3 0,1 1,6 0 a3,3 0,1 1,-6 0 M41,59 L64,59 L64,63 L41,63 Z" />
+        <path
+            android:fillColor="#CBD5E1"
+            android:pathData="M33,73 m-3,0 a3,3 0,1 1,6 0 a3,3 0,1 1,-6 0 M41,71 L58,71 L58,75 L41,75 Z" />
+    </group>
+</vector>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bảng màu thống nhất toàn app: Đỏ chủ đạo (Crimson Red) + Trung tính (Slate & White) -->
+    <color name="primary_red">#C8102E</color>
+    <color name="primary_red_dark">#9B0C23</color>
+    <color name="primary_red_light">#FFF1F2</color>
+    <color name="primary_red_border">#FECDD3</color>
+
+    <!-- Màu phụ trung tính cho nút phụ, nền & viền -->
+    <color name="btn_secondary_bg">#334155</color>
+    <color name="btn_tonal_bg">#F1F5F9</color>
+    <color name="divider_gray">#E2E8F0</color>
+
+    <color name="bg_light">#F8FAFC</color>
+    <color name="card_bg">#FFFFFF</color>
+
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_hint">#94A3B8</color>
+
+    <!-- Màu trạng thái ghế xe -->
+    <color name="seat_available">#FFFFFF</color>
+    <color name="seat_available_border">#E2E8F0</color>
+    <color name="seat_holding">#FEF3C7</color>       <!-- Vàng nhạt: Đang giữ chỗ -->
+    <color name="seat_holding_text">#B45309</color>
+    <color name="seat_booked">#E2E8F0</color>        <!-- Xám: Đã đặt / Không bán -->
+    <color name="seat_booked_text">#64748B</color>
+    <color name="seat_selected">#C8102E</color>      <!-- Đỏ chủ đạo: Đang chọn -->
+
+    <!-- Badge thống nhất theo tone đỏ chủ đạo -->
+    <color name="badge_green">#C8102E</color>
+    <color name="badge_red">#C8102E</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

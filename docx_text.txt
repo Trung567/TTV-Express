@@ -1,0 +1,60 @@
+HỆ THỐNG QUẢN LÝ VÀ ĐẶT VÉ XE KHÁCH
+Bản mô tả ý tưởng và kịch bản dự án
+1. Tổng quan dự án
+Xây dựng hệ thống quản lý và đặt vé xe khách cho một nhà xe. Hệ thống phục vụ ba nhóm người dùng chính: khách hàng, nhân viên và tài xế. Phụ xe sử dụng chức năng của nhân viên khi xác nhận đón khách; việc thanh toán được thực hiện qua cổng thanh toán bên ngoài.
+Quy mô ban đầu có thể hình dung khoảng 3–4 xe, mỗi xe có 40 ghế, đánh số từ 1 đến 40 và hiển thị theo sơ đồ 2 hàng, mỗi hàng 20 ghế. Nhà xe có thể tạo nhiều tuyến đường và nhiều chuyến chạy khác nhau.
+2. Quản lý tuyến đường và chuyến xe
+Nhân viên là người khởi tạo và quản lý tuyến đường, chuyến xe. Mỗi tuyến gồm hai chiều (chiều đi và chiều về), mỗi chiều có các điểm đón/trả được thiết lập sẵn. Ví dụ chiều đi của tuyến Nam Định → Hà Nội: điểm đầu → điểm 1 → điểm 2 → điểm 3 → điểm 4 → điểm cuối.
+Khi tạo chuyến, nhân viên lựa chọn tuyến, chiều, thời gian chạy, xe sử dụng và các thông tin cần thiết. Một tuyến có thể có nhiều chuyến trong ngày và các chuyến có thể sử dụng những xe khác nhau.
+3. Phân công tài xế
+Nhân viên vào ứng dụng sẽ xem được lịch chạy xe của ngày tiếp theo. Hệ thống dựa trên lịch làm việc để đề xuất những tài xế đang trống hoặc không bị trùng lịch.
+Nhân viên là người quyết định tài xế cuối cùng và thực hiện phân công. Hệ thống kiểm tra xung đột lịch và hỗ trợ nhân viên lựa chọn.
+4. Ứng dụng dành cho tài xế
+Khi được nhân viên phân công chuyến, tài xế nhìn thấy chuyến xe được giao và có hai lựa chọn: “Nhận chuyến” hoặc “Hủy chuyến”.
+Nếu tài xế hủy chuyến, chuyến đó chuyển về trạng thái chưa có tài xế. Nhân viên nhận được thông tin hủy, xem danh sách tài xế phù hợp và phân công tài xế khác.
+Sau khi hoàn thành chuyến, thông tin chuyến được lưu vào lịch sử. Thời gian chạy được cộng vào tổng số giờ đã chạy của tài xế để thống kê theo tháng.
+5. Khách hàng tìm kiếm và đặt vé
+Khách hàng tìm kiếm theo điểm đi, điểm đến và ngày đi. Sau khi chọn chuyến, khách hàng chọn điểm đón, chọn một hoặc nhiều ghế trên sơ đồ 40 ghế rồi thanh toán.
+Hệ thống chỉ sử dụng thanh toán trực tuyến. Trong thời gian thanh toán, ghế được giữ tạm thời khoảng 5–10 phút. Ghế đang được giữ không hiển thị là ghế trống đối với khách hàng khác. Thanh toán thành công thì ghế thành đã đặt; hết thời gian mà chưa thanh toán hoặc thanh toán thất bại thì ghế trở lại trạng thái trống. Nếu cổng thanh toán báo thành công sau khi đã hết thời gian giữ và ghế đã bị khách khác giữ hoặc đặt, hệ thống hoàn tiền cho khách.
+6. Vé và thông tin tài xế
+Sau khi đặt vé thành công, khách hàng có thể xem thông tin chuyến, ghế, điểm đón và vé điện tử/QR nếu triển khai chức năng này.
+Khi chuyến đã có tài xế, khách hàng có thể xem tài xế hiện tại của chuyến đã đặt, gồm tên và số điện thoại; nếu chưa có tài xế, hệ thống hiển thị trạng thái chưa phân công. Nếu nhân viên thay đổi tài xế, thông tin mà khách hàng nhìn thấy cũng được cập nhật theo tài xế mới.
+7. Đón hành khách
+Khi xe chuẩn bị chạy, nhân viên/phụ xe tìm thông tin đặt vé bằng số điện thoại khách hàng. Sau khi xác nhận đúng hành khách và chuyến xe, nhân viên xác nhận trạng thái “đã đón khách”.
+8. Thay đổi hoặc hủy vé
+Hệ thống cần xử lý các tình huống khách hàng bận hoặc phát sinh nhu cầu thay đổi vé. Việc đổi/hủy vé thực hiện theo quy định của nhà xe và trạng thái chuyến (thời hạn đổi/hủy, mức phí và cách hoàn tiền do nhà xe quy định sau). Với trường hợp đặt vé qua điện thoại, nhân viên có thể hỗ trợ tạo hoặc xử lý vé cho khách; do hệ thống chỉ dùng thanh toán trực tuyến, nhân viên giữ ghế giúp khách và gửi liên kết thanh toán để khách thanh toán trong thời gian giữ ghế.
+9. Luồng hoạt động tổng thể
+Nhân viên tạo tuyến, chuyến và chọn xe → phân công tài xế → tài xế nhận chuyến → khách hàng tìm chuyến → chọn điểm đón → chọn ghế → giữ ghế tạm thời → thanh toán trực tuyến → vé được xác nhận → khách hàng theo dõi tài xế hiện tại → nhân viên/phụ xe xác nhận đón khách bằng số điện thoại → tài xế hoàn thành chuyến → chuyến lưu vào lịch sử và cập nhật số giờ chạy.
+10. Phân chia vai trò
+Khách hàng:
+Tìm kiếm chuyến xe (theo điểm đi, điểm đến, ngày đi).
+Chọn điểm đón.
+Chọn một hoặc nhiều ghế.
+Thanh toán trực tuyến.
+Xem vé và tài xế hiện tại.
+Đổi/hủy vé theo quy định.
+Nhân viên:
+Tạo và quản lý tuyến đường, chiều đi/về và điểm dừng.
+Tạo chuyến xe và chọn xe cho chuyến.
+Theo dõi lịch chạy ngày tiếp theo.
+Phân công tài xế.
+Xử lý tài xế hủy chuyến và phân công lại.
+Hỗ trợ đặt vé, đổi/hủy vé qua điện thoại.
+Xác nhận đón hành khách (nhân viên hoặc phụ xe).
+Theo dõi lịch sử chuyến và thống kê.
+Tài xế:
+Xem chuyến được phân công.
+Nhận hoặc hủy chuyến.
+Hoàn thành chuyến.
+Xem lịch sử và số giờ đã chạy.
+11. Phạm vi hình dung ban đầu
+Hệ thống tập trung vào một nhà xe, khoảng 3–4 xe, mỗi xe 40 ghế. Có nhiều tuyến và nhiều chuyến. Nhân viên chủ động tạo tuyến/chuyến và quyết định phân công tài xế. Khách hàng có thể chọn nhiều ghế trong một lần đặt vé, thanh toán trực tuyến và được đảm bảo ghế đang giữ không bị khách khác đặt trùng trong thời gian thanh toán.
+12. Các sơ đồ thiết kế
+12.1 Sơ đồ use case
+Hình 1. Sơ đồ use case: các chức năng theo từng vai trò
+12.2 Sơ đồ lớp
+Hình 2. Sơ đồ lớp: các thực thể chính và quan hệ giữa chúng
+12.3 Sơ đồ tuần tự: khách hàng đặt vé
+Hình 3. Luồng tìm chuyến, giữ ghế và thanh toán trực tuyến
+12.4 Sơ đồ trạng thái của ghế
+Hình 4. Các trạng thái của một ghế trên một chuyến

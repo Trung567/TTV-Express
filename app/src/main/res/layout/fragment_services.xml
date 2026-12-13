@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_light">
+
+    <!-- Top Header đỏ chữ trắng: "Tiện ích" theo mẫu -->
+    <LinearLayout
+        android:tag="status_bar_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/primary_red"
+        android:orientation="vertical"
+        android:paddingTop="14dp"
+        android:paddingBottom="16dp"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tiện ích"
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Nhóm 1: Chức năng yêu thích -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Chức năng yêu thích"
+                android:textColor="@color/text_primary"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="4"
+                android:layout_marginTop="16dp">
+
+                <!-- 1. Đặt vé -->
+                <LinearLayout
+                    android:id="@+id/btn_svc_book"
+                    android:layout_width="0dp"
+                    android:layout_columnWeight="1"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginBottom="18dp"
+                    android:orientation="vertical">
+                    <FrameLayout android:layout_width="54dp" android:layout_height="54dp" android:background="@drawable/bg_circle_icon">
+                        <ImageView android:layout_width="26dp" android:layout_height="26dp" android:layout_gravity="center" android:src="@drawable/ic_bus" app:tint="@color/primary_red"/>
+                    </FrameLayout>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:gravity="center" android:text="Đặt vé xe" android:textSize="12sp" android:textColor="@color/text_primary"/>
+                </LinearLayout>
+
+                <!-- 2. Tra cứu tuyến -->
+                <LinearLayout
+                    android:id="@+id/btn_svc_routes"
+                    android:layout_width="0dp"
+                    android:layout_columnWeight="1"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginBottom="18dp"
+                    android:orientation="vertical">
+                    <FrameLayout android:layout_width="54dp" android:layout_height="54dp" android:background="@drawable/bg_circle_icon">
+                        <ImageView android:layout_width="26dp" android:layout_height="26dp" android:layout_gravity="center" android:src="@drawable/ic_search" app:tint="@color/primary_red"/>
+                    </FrameLayout>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:gravity="center" android:text="Tra cứu tuyến" android:textSize="12sp" android:textColor="@color/text_primary"/>
+                </LinearLayout>
+
+                <!-- 3. Lịch chạy xe -->
+                <LinearLayout
+                    android:id="@+id/btn_svc_schedule"
+                    android:layout_width="0dp"
+                    android:layout_columnWeight="1"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginBottom="18dp"
+                    android:orientation="vertical">
+                    <FrameLayout android:layout_width="54dp" android:layout_height="54dp" android:background="@drawable/bg_circle_icon">
+                        <ImageView android:layout_width="26dp" android:layout_height="26dp" android:layout_gravity="center" android:src="@drawable/ic_calendar" app:tint="@color/primary_red"/>
+                    </FrameLayout>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:gravity="center" android:text="Lịch chạy xe" android:textSize="12sp" android:textColor="@color/text_primary"/>
+                </LinearLayout>
+
+                <!-- 4. Vé của tôi -->
+                <LinearLayout
+                    android:id="@+id/btn_svc_tickets"
+                    android:layout_width="0dp"
+                    android:layout_columnWeight="1"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginBottom="18dp"
+                    android:orientation="vertical">
+                    <FrameLayout android:layout_width="54dp" android:layout_height="54dp" android:background="@drawable/bg_circle_icon">
+                        <ImageView android:layout_width="26dp" android:layout_height="26dp" android:layout_gravity="center" android:src="@drawable/ic_ticket" app:tint="@color/primary_red"/>
+                    </FrameLayout>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:gravity="center" android:text="Vé của tôi" android:textSize="12sp" android:textColor="@color/text_primary"/>
+                </LinearLayout>
+
+            </GridLayout>
+
+            <!-- Nhóm 2: Quản lý & Vận hành (Nhân viên & Tài xế) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Quản lý &amp; Vận hành nhà xe"
+                android:textColor="@color/text_primary"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="3"
+                android:layout_marginTop="16dp">
+
+                <!-- 5. Soát vé đón khách -->
+                <LinearLayout
+                    android:id="@+id/btn_svc_pickup"
+                    android:layout_width="0dp"
+                    android:layout_columnWeight="1"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginBottom="18dp"
+                    android:orientation="vertical">
+                    <FrameLayout android:layout_width="54dp" android:layout_height="54dp" android:background="@drawable/bg_circle_icon">
+                        <ImageView android:layout_width="26dp" android:layout_height="26dp" android:layout_gravity="center" android:src="@drawable/ic_qr_scan" app:tint="@color/primary_red"/>
+                    </FrameLayout>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:gravity="center" android:text="Soát vé\nđón khách" android:textSize="12sp" android:textColor="@color/text_primary"/>
+                </LinearLayout>
+
+                <!-- 7. Nhận chuyến (Tài xế) -->
+                <LinearLayout
+                    android:id="@+id/btn_svc_driver_trips"
+                    android:layout_width="0dp"
+                    android:layout_columnWeight="1"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginBottom="18dp"
+                    android:orientation="vertical">
+                    <FrameLayout android:layout_width="54dp" android:layout_height="54dp" android:background="@drawable/bg_circle_icon">
+                        <ImageView android:layout_width="26dp" android:layout_height="26dp" android:layout_gravity="center" android:src="@drawable/ic_bus" app:tint="@color/primary_red"/>
+                    </FrameLayout>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:gravity="center" android:text="Chuyến xe\ntài xế" android:textSize="12sp" android:textColor="@color/text_primary"/>
+                </LinearLayout>
+
+                <!-- 8. Thống kê giờ chạy -->
+                <LinearLayout
+                    android:id="@+id/btn_svc_driver_hours"
+                    android:layout_width="0dp"
+                    android:layout_columnWeight="1"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginBottom="18dp"
+                    android:orientation="vertical">
+                    <FrameLayout android:layout_width="54dp" android:layout_height="54dp" android:background="@drawable/bg_circle_icon">
+                        <ImageView android:layout_width="26dp" android:layout_height="26dp" android:layout_gravity="center" android:src="@drawable/ic_calendar" app:tint="@color/primary_red"/>
+                    </FrameLayout>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:gravity="center" android:text="Thống kê\ngiờ chạy" android:textSize="12sp" android:textColor="@color/text_primary"/>
+                </LinearLayout>
+
+            </GridLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</LinearLayout>

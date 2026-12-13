@@ -1,0 +1,110 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="120dp"
+    android:viewportWidth="360"
+    android:viewportHeight="120">
+
+    <!-- Soft distant city / hill silhouettes in pale rose -->
+    <path
+        android:fillColor="#FFE4E6"
+        android:pathData="M0,76 Q65,42 138,68 T285,56 Q326,48 360,64 L360,120 L0,120 Z" />
+
+    <!-- Subtle cityscape silhouettes -->
+    <path
+        android:fillColor="#FECDD3"
+        android:pathData="M24,70 L24,42 L44,42 L44,70 Z M50,70 L50,30 L74,30 L74,70 Z M80,70 L80,48 L98,48 L98,70 Z M264,70 L264,38 L286,38 L286,70 Z M292,70 L292,26 L318,26 L318,70 Z M324,70 L324,46 L342,46 L342,70 Z" />
+
+    <!-- Closer rolling hill wave -->
+    <path
+        android:fillColor="#FDA4AF"
+        android:fillAlpha="0.45"
+        android:pathData="M0,88 Q90,62 185,82 T360,76 L360,120 L0,120 Z" />
+
+    <!-- Road surface -->
+    <path
+        android:fillColor="#334155"
+        android:pathData="M0,92 L360,92 L360,120 L0,120 Z" />
+
+    <!-- Road top shoulder highlight -->
+    <path
+        android:fillColor="#475569"
+        android:pathData="M0,92 L360,92 L360,95 L0,95 Z" />
+
+    <!-- Road dashed center markings -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.85"
+        android:pathData="M18,105 L44,105 L44,108 L18,108 Z M68,105 L94,105 L94,108 L68,108 Z M118,105 L144,105 L144,108 L118,108 Z M168,105 L194,105 L194,108 L168,108 Z M218,105 L244,105 L244,108 L218,108 Z M268,105 L294,105 L294,108 L268,108 Z M318,105 L344,105 L344,108 L318,108 Z" />
+
+    <!-- Subtle location pin left -->
+    <path
+        android:fillColor="#C8102E"
+        android:fillAlpha="0.25"
+        android:pathData="M56,74 C56,68.5 60.5,64 66,64 C71.5,64 76,68.5 76,74 C76,80.5 66,89 66,89 C66,89 56,80.5 56,74 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M66,70.5 a3.2,3.2 0,1 0,0 6.4 a3.2,3.2 0,1 0,0 -6.4 Z" />
+
+    <!-- Stylized Crimson Coach Bus centered on road -->
+    <!-- Bus body -->
+    <path
+        android:fillColor="#C8102E"
+        android:pathData="M126,56 Q126,48 134,48 L228,48 Q236,48 238,56 L242,74 L242,88 Q242,92 238,92 L128,92 Q124,92 124,88 L124,56 Z" />
+
+    <!-- Bus lower crimson accent strip -->
+    <path
+        android:fillColor="#9B0C23"
+        android:pathData="M124,80 L242,80 L242,88 Q242,92 238,92 L128,92 Q124,92 124,88 Z" />
+
+    <!-- Bus white speed stripe -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.9"
+        android:pathData="M124,75 L242,75 L242,78 L124,78 Z" />
+
+    <!-- Bus windows -->
+    <path
+        android:fillColor="#FFF1F2"
+        android:pathData="M132,54 L152,54 Q154,54 154,56 L154,69 Q154,71 152,71 L132,71 Q130,71 130,69 L130,56 Q130,54 132,54 Z" />
+    <path
+        android:fillColor="#FFF1F2"
+        android:pathData="M159,54 L179,54 Q181,54 181,56 L181,69 Q181,71 179,71 L159,71 Q157,71 157,69 L157,56 Q157,54 159,54 Z" />
+    <path
+        android:fillColor="#FFF1F2"
+        android:pathData="M186,54 L206,54 Q208,54 208,56 L208,69 Q208,71 206,71 L186,71 Q184,71 184,69 L184,56 Q184,54 186,54 Z" />
+    <!-- Front windshield -->
+    <path
+        android:fillColor="#FFF1F2"
+        android:pathData="M214,54 L231,54 Q233,54 234,56 L237,69 Q237,71 235,71 L214,71 Q212,71 212,69 L212,56 Q212,54 214,54 Z" />
+
+    <!-- Headlight glow -->
+    <path
+        android:fillColor="#FDE68A"
+        android:pathData="M238,82 L242,82 L242,86 L238,86 Z" />
+
+    <!-- Rear wheel -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M148,83 a9,9 0,1 0,0 18 a9,9 0,1 0,0 -18 Z" />
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M148,88 a4,4 0,1 0,0 8 a4,4 0,1 0,0 -8 Z" />
+
+    <!-- Front wheel -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M216,83 a9,9 0,1 0,0 18 a9,9 0,1 0,0 -18 Z" />
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M216,88 a4,4 0,1 0,0 8 a4,4 0,1 0,0 -8 Z" />
+
+    <!-- Subtle location pin right -->
+    <path
+        android:fillColor="#C8102E"
+        android:fillAlpha="0.25"
+        android:pathData="M286,72 C286,66.5 290.5,62 296,62 C301.5,62 306,66.5 306,72 C306,78.5 296,87 296,87 C296,87 286,78.5 286,72 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M296,68.5 a3.2,3.2 0,1 0,0 6.4 a3.2,3.2 0,1 0,0 -6.4 Z" />
+
+</vector>
