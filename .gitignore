@@ -24,6 +24,7 @@ node_modules/
 backend/node_modules/
 admin-web/node_modules/
 admin-web/dist/
+*.tsbuildinfo
 npm-debug.log*
 *.log
 
